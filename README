@@ -1,0 +1,185 @@
+
+
+# URL Shortener
+
+A full-stack URL Shortener application built with Express, React, Tailwind CSS, and MongoDB.
+
+## Features
+
+- Shorten long URLs for easy sharing and tracking.[3][5]
+- Redirect users from short URLs to original links.[6][1]
+- Track click count and manage shortened URLs.[5][1]
+- Responsive frontend built with React and Tailwind CSS.[5]
+- MongoDB as database for persistent storage.[1][5]
+- API-based architecture for scalability and integration.[3][5]
+
+## Technology Stack
+
+| Component   | Technology              |
+|-------------|------------------------|
+| Backend     | Express (Node.js)      |
+| Frontend    | React + Tailwind CSS   |
+| Database    | MongoDB (Mongoose)     |
+| API Design  | RESTful Endpoints      |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js & npm
+- MongoDB (local or Atlas)
+- Yarn (optional)
+
+### Backend Setup
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Configure environment variables in `.env`:
+   ```
+   MONGODB_URI=your-mongodb-connection-string
+   ```
+3. Start the backend server:
+   ```
+   npm run dev
+   ```
+
+### Frontend Setup
+
+1. Go to the `client` folder:
+   ```bash
+   cd client
+   ```
+2. Install dependencies:
+   ```
+   npm install
+   ```
+3. Start the client:
+   ```
+   npm start
+   ```
+
+## API Endpoints
+
+| Method | Endpoint             | Description                              |
+|--------|----------------------|------------------------------------------|
+| POST   | `/api/shorten`       | Create a short URL from a long URL       |
+| GET    | `/api/urls`          | Get all shortened URLs                   |
+| GET    | `/api/:shortUrl`     | Redirect to the original long URL        |
+| DELETE | `/api/delete/:shortUrl` | Delete a short URL                    |
+
+## Folder Structure
+
+```
+url-shortener/
+├── controllers/
+├── models/
+├── routes/
+├── client/           # React + Tailwind frontend
+├── .env
+├── index.js
+├── package.json
+```
+
+## License
+
+This project is open source and available under the MIT License.
+
+***
+
+Feel free to customize further with project links, screenshots, or contribution guides as needed.Here’s a complete README for a URL Shortener project using Express, React + Tailwind, and MongoDB:[1][5]
+
+***
+
+# URL Shortener
+
+A full-stack application that generates short URLs from long links. Built with **Express** server, **React** and **Tailwind CSS** client, and **MongoDB** for persistent storage.[3][5][1]
+
+## Features
+
+- Shorten long URLs for easy sharing
+- Redirect from short URLs to the original links
+- Track the number of clicks per URL
+- Manage URLs securely with MongoDB backend
+- Responsive single-page interface with React and Tailwind CSS[5][1]
+
+## Tech Stack
+
+| Layer     | Technology           |
+|-----------|----------------------|
+| Backend   | Express, Node.js     |
+| Frontend  | React, Tailwind CSS  |
+| Database  | MongoDB, Mongoose    |
+
+## Getting Started
+
+### Backend Setup
+
+1. Clone repo and install server dependencies  
+   ```bash
+   npm install
+   ```
+2. Add `.env` file with MongoDB URI  
+   ```
+   MONGODB_URI=your_mongodb_connection_string
+   ```
+3. Run server  
+   ```
+   npm run dev
+   ```
+
+### Frontend Setup
+
+1. Go to client directory  
+   ```bash
+   cd client
+   ```
+2. Install React dependencies  
+   ```
+   npm install
+   ```
+3. Run client  
+   ```
+   npm start
+   ```
+
+## API Endpoints
+
+| Method | Endpoint           | Description                    |
+|--------|--------------------|--------------------------------|
+| POST   | /api/shorten       | Create new short URL           |
+| GET    | /api/urls          | Retrieve all URLs              |
+| GET    | /:shortUrl         | Redirect to long URL           |
+| DELETE | /api/delete/:id    | Delete a URL                   |
+
+## Folder Structure
+
+```
+url-shortener/
+├── controllers/
+├── models/
+├── routes/
+├── client/           # React frontend
+├── .env
+├── index.js
+├── package.json
+```
+
+## License
+
+MIT
+
+***
+
+Modify and expand for screenshots, contributor info, or live demo links as needed.[3][5]
+
+[1](https://github.com/CGreenP/URL-Shortener)
+[2](https://nikk.hashnode.dev/building-a-short-url-project)
+[3](https://github.com/sauravhathi/url-shortner)
+[4](https://www.youtube.com/watch?v=SLpUKAGnm-g)
+[5](https://dev.to/manthanank/building-a-url-shortener-app-with-nodejs-and-mongodb-bhh)
+[6](https://freshman.tech/url-shortener/)
+[7](https://www.freecodecamp.org/news/mongodb-node-express-project/)
+[8](https://www.youtube.com/watch?v=fgxtdwSC9WM)
+[9](https://thinkingserious.com/2024/11/30/building-a-url-shortener-with-node-js-mongodb-and-vercel-in-30-minutes/)
